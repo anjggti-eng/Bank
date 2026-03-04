@@ -1,0 +1,8 @@
+
+{
+  "name": "TI BANK - Your Digital Future",
+  "description": "A high-performance, secure digital banking experience featuring PIX transfers, real-time investment tracking, credit card management, and an AI-powered financial assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

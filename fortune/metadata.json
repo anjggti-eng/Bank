@@ -1,0 +1,5 @@
+{
+  "name": "Fortune Tiger Simulator",
+  "description": "A high-fidelity simulation of the popular 'Jogo do Tigrinho' slot game, featuring an AI-powered Tiger mascot that reacts to your gameplay using Google Gemini.",
+  "requestFramePermissions": []
+}
